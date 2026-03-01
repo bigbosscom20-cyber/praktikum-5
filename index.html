@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Pribadi</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <style>
+        /* Warna orange pekat header */
+        .bg-orange-pekat {
+            background-color: #FF8C00; /* Dark orange */
+        }
+
+        /* Memperkecil ukuran slide foto */
+        .carousel-item img {
+            max-height: 350px; /* untuk atur tinggi maksimal */
+            object-fit: cover;  /* ukuran gambar fit */
+            width: 100%;        /* lebar container */
+        }
+    </style>
+</head>
+<body>
+    
+<header>
+<div class="container-fluid bg-orange-pekat bg-gradient"> <!-- kelas kustom orange pekat -->
+
+    <div class="row">
+        <div class="col-9 order-last">
+        <h1 class="text-black">Blog Pribadi Saya</h1>
+        </div>
+        <div class="col-2">
+        <img src="assets/logo.jpg" alt="logo blog pribadi saya" class="img-thumbnail">
+        </div>
+    </div>
+    <!-- Tambahkan navigasi atau elemen header lainnya di sini -->
+</div>  
+</header>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+      <a class="navbar-brand" href="#">Berita terkini</a>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Perekrutan</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<section id="topnews">
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="assets/img/page1.jpeg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="assets/img/page2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="assets/img/page3.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!-- Tambahkan konten berita terbaru di sini -->
+</section>
+
+<section id="gallery">
+<!-- Tambahkan galeri foto atau konten visual lainnya di sini -->
+</section>
+
+<section id="contact">
+<!-- Tambahkan informasi kontak atau formulir kontak di sini -->
+</section>
+
+<footer>
+<!-- Tambahkan informasi hak cipta atau elemen footer lainnya di sini -->
+</footer>
+<script src="assets/js/bootstrap.min.js"></script>
+</body>
+</html>
